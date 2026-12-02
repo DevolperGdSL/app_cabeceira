@@ -39,14 +39,3 @@ Para garantir que nenhuma escala ou aviso seja bloqueado por economia de bateria
 ## Nota sobre Distribuição
 
 Este repositório funciona como canal temporário de distribuição de versões Android enquanto preparamos a publicação oficial do Cabeceira App na **Google Play Store**.
-
----
-
-## Guia Rápido do Desenvolvedor (Como lançar uma nova versão aqui)
-
-1. Gere o novo `.apk` no **EAS Build** (`eas build --platform android --profile preview`).
-2. Baixe o `.apk` gerado e crie uma nova **Release** aqui em `DevolperGdSL/app_cabeceira` com a tag da versão (ex.: `v5.4.0`), anexando o arquivo `.apk` em **Assets**.
-3. No **Cabeceira App** (conta `dev`), abra **Gerenciar → Painel Dev → Versionamento do App**:
-   - Informe a **Versão Atual Disponível** (ex.: `5.4.0`) e a **Versão Mínima Obrigatória**.
-   - Cole o link direto do `.apk` (ou mantenha `https://github.com/DevolperGdSL/app_cabeceira/releases/latest`).
-   - Liste as novidades da versão e clique em **Salvar Versão no Firebase**.
